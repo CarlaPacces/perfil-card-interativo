@@ -1,20 +1,30 @@
-Card de perfil interativo
+💳 Card de Perfil Interativo
 
-Um card moderno feito com HTML, SCSS e JavaScript
+Projeto de um card de perfil interativo, moderno e responsivo, desenvolvido com HTML, SCSS e JavaScript.
 
-Designer responsivo
+Uma interface dinâmica que combina design moderno, animações e interações para proporcionar uma experiência visual diferenciada.
 
-Duplo clique na foto aparece um coração
+✨ Funcionalidades
 
-Um clique no nome aparece uma chuva de confetes
+Card de perfil com design moderno e responsivo.
+Duplo clique na foto de perfil para exibir uma animação de coração ❤️.
+Clique no nome para ativar uma chuva de confetes 🎉.
+Botões de redes sociais com feedback visual ao clicar.
+Alternância entre os temas Dark e Light.
+Animações e efeitos interativos utilizando JavaScript.
+Interface adaptável para diferentes tamanhos de tela.
 
-Os botões das redes sociais com feedback ao clicar
+🛠️ Tecnologias utilizadas
 
-Tema Dark/Light
+HTML5
+SCSS
+JavaScript puro (Vanilla JavaScript)
 
-Projeto feito apenas para estudo
+🎯 Objetivo do projeto
 
-Mostrando a minha eveolução
+Projeto desenvolvido para fins de estudo, com o objetivo de praticar conceitos de desenvolvimento Front-End, estilização, responsividade e manipulação do DOM com JavaScript.
 
+Uma oportunidade de colocar em prática meus conhecimentos e demonstrar minha evolução na área de tecnologia.
 
-
+🚀 Como executar
+https://github.com/CarlaPacces/perfil-card-interativo 
