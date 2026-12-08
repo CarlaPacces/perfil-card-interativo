@@ -16,9 +16,9 @@ Uma interface dinâmica que combina design moderno, animações e interações p
 
 # 🛠️ Tecnologias utilizadas
 
-HTML5
-SCSS
-JavaScript puro (Vanilla JavaScript)
+- HTML5
+- SCSS
+- JavaScript puro (Vanilla JavaScript)
 
 # 🎯 Objetivo do projeto
 
